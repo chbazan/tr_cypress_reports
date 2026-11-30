@@ -1,22 +1,22 @@
 Timestamp,Cliente,Ambiente,Sección,Descripción,Versión,P95 (ms) actual,P95 (ms) histórico,Porcentaje de mejora/empeora
-2026-11-26T09:34:56-03:00,Voii,Testing04,Operaciones,Anular una operación de Adelanto,V4.738,679.75,713.9,4.78
-2026-11-26T09:34:56-03:00,Voii,Testing04,Operaciones,Anular una operación de Calls,V4.738,720.25,745.4,3.37
-2026-11-26T09:34:56-03:00,Voii,Testing04,Operaciones,Anular una operación de Cambios,V4.738,772.75,944.6,18.19
-2026-11-26T09:34:56-03:00,Voii,Testing04,Operaciones,Anular una operación de Caucion,V4.738,776.5,726.1,-6.94
-2026-11-26T09:34:56-03:00,Voii,Testing04,Operaciones,Anular una operación de Futuros,V4.738,691.75,707.7,2.25
-2026-11-26T09:34:56-03:00,Voii,Testing04,Operaciones,Anular una operación de Repos,V4.738,925.75,943.5,1.88
-2026-11-26T09:34:56-03:00,Voii,Testing04,Operaciones,Anular una operación de Títulos,V4.738,839.0,951.7,11.84
-2026-11-26T09:34:56-03:00,Voii,Testing04,Operaciones,Dar de alta una operación de Adelantos,V4.738,3636.5,3455.5,-5.24
-2026-11-26T09:34:56-03:00,Voii,Testing04,Operaciones,Dar de alta una operación de Calls,V4.738,3718.0,3715.9,-0.06
-2026-11-26T09:34:56-03:00,Voii,Testing04,Operaciones,Dar de alta una operación de Cambios,V4.738,14034.5,8309.1,-68.91
-2026-11-26T09:34:56-03:00,Voii,Testing04,Operaciones,Dar de alta una operación de Caucion,V4.738,3339.5,3316.0,-0.71
-2026-11-26T09:34:56-03:00,Voii,Testing04,Operaciones,Dar de alta una operación de Futuros,V4.738,3529.0,3653.5,3.41
-2026-11-26T09:34:56-03:00,Voii,Testing04,Operaciones,Dar de alta una operación de Repos,V4.738,8535.25,7982.7,-6.92
-2026-11-26T09:34:56-03:00,Voii,Testing04,Operaciones,Dar de alta una operación de Títulos,V4.738,4167.0,4248.9,1.93
-2026-11-26T09:34:56-03:00,Voii,Testing04,Operaciones,Modificar una operación de Adelanto,V4.738,1942.0,1917.0,-1.3
-2026-11-26T09:34:56-03:00,Voii,Testing04,Operaciones,Modificar una operación de Calls,V4.738,2259.5,2180.2,-3.64
-2026-11-26T09:34:56-03:00,Voii,Testing04,Operaciones,Modificar una operación de Cambios,V4.738,2087.5,2058.1,-1.43
-2026-11-26T09:34:56-03:00,Voii,Testing04,Operaciones,Modificar una operación de Caucion,V4.738,2073.25,2242.9,7.56
-2026-11-26T09:34:56-03:00,Voii,Testing04,Operaciones,Modificar una operación de Futuros,V4.738,1842.5,2110.3,12.69
-2026-11-26T09:34:56-03:00,Voii,Testing04,Operaciones,Modificar una operación de Repos,V4.738,2217.25,2144.6,-3.39
-2026-11-26T09:34:56-03:00,Voii,Testing04,Operaciones,Modificar una operación de Títulos,V4.738,2645.25,2400.5,-10.2
+2026-11-30T09:35:21-03:00,Voii,Testing04,Operaciones,Anular una operación de Adelanto,V4.738,681.4,713.9,4.55
+2026-11-30T09:35:21-03:00,Voii,Testing04,Operaciones,Anular una operación de Calls,V4.738,719.7,745.4,3.45
+2026-11-30T09:35:21-03:00,Voii,Testing04,Operaciones,Anular una operación de Cambios,V4.738,771.3,944.6,18.35
+2026-11-30T09:35:21-03:00,Voii,Testing04,Operaciones,Anular una operación de Caucion,V4.738,774.0,726.1,-6.6
+2026-11-30T09:35:21-03:00,Voii,Testing04,Operaciones,Anular una operación de Futuros,V4.738,821.8,707.7,-16.12
+2026-11-30T09:35:21-03:00,Voii,Testing04,Operaciones,Anular una operación de Repos,V4.738,921.9,943.5,2.29
+2026-11-30T09:35:21-03:00,Voii,Testing04,Operaciones,Anular una operación de Títulos,V4.738,838.2,951.7,11.93
+2026-11-30T09:35:21-03:00,Voii,Testing04,Operaciones,Dar de alta una operación de Adelantos,V4.738,3627.4,3455.5,-4.97
+2026-11-30T09:35:21-03:00,Voii,Testing04,Operaciones,Dar de alta una operación de Calls,V4.738,3701.8,3715.9,0.38
+2026-11-30T09:35:21-03:00,Voii,Testing04,Operaciones,Dar de alta una operación de Cambios,V4.738,13838.8,8309.1,-66.55
+2026-11-30T09:35:21-03:00,Voii,Testing04,Operaciones,Dar de alta una operación de Caucion,V4.738,3336.8,3316.0,-0.63
+2026-11-30T09:35:21-03:00,Voii,Testing04,Operaciones,Dar de alta una operación de Futuros,V4.738,3527.0,3653.5,3.46
+2026-11-30T09:35:21-03:00,Voii,Testing04,Operaciones,Dar de alta una operación de Repos,V4.738,8519.9,7982.7,-6.73
+2026-11-30T09:35:21-03:00,Voii,Testing04,Operaciones,Dar de alta una operación de Títulos,V4.738,4315.6,4248.9,-1.57
+2026-11-30T09:35:21-03:00,Voii,Testing04,Operaciones,Modificar una operación de Adelanto,V4.738,1938.8,1917.0,-1.14
+2026-11-30T09:35:21-03:00,Voii,Testing04,Operaciones,Modificar una operación de Calls,V4.738,2241.6,2180.2,-2.82
+2026-11-30T09:35:21-03:00,Voii,Testing04,Operaciones,Modificar una operación de Cambios,V4.738,2085.2,2058.1,-1.32
+2026-11-30T09:35:21-03:00,Voii,Testing04,Operaciones,Modificar una operación de Caucion,V4.738,2065.1,2242.9,7.93
+2026-11-30T09:35:21-03:00,Voii,Testing04,Operaciones,Modificar una operación de Futuros,V4.738,1839.0,2110.3,12.86
+2026-11-30T09:35:21-03:00,Voii,Testing04,Operaciones,Modificar una operación de Repos,V4.738,2214.3,2144.6,-3.25
+2026-11-30T09:35:21-03:00,Voii,Testing04,Operaciones,Modificar una operación de Títulos,V4.738,2627.1,2400.5,-9.44
