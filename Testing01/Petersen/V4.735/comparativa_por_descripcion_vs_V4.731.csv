@@ -1,38 +1,38 @@
 Timestamp,Cliente,Ambiente,Versión actual,Versión comparada,Sección,Descripción,P95 (ms) de la versión actual,P95 (ms) de la versión comparada,Porcentaje de mejora/empeora
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Cashflow,Visualizar el cashflow Banco Central,32305.25,30058.0,-7.48
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Cashflow,Visualizar el cashflow Intradiario,14271.75,14549.0,1.91
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Consultas,Consultar 3000 operaciones,55684.0,43861.0,-26.96
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Consultas,Ingresar en consultas de operaciones,4328.25,4417.0,2.01
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Dashboard,Cambio de vista a Default Mesa,1401.0,1288.0,-8.77
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Dashboard,Cambio de vista a Default Tesorería,1733.0,1297.0,-33.62
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Dashboard,Login y primer ingreso al Dashboard,4684.5,4206.0,-11.38
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Dashboard,Segundo ingreso al Dashboard,1252.25,1100.0,-13.84
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Límites,Agregar un límite para un Call,2014.5,1993.0,-1.08
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Límites,Dar de alta una operación de Call afectada por un límite,97824.0,99499.0,1.68
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Límites,Eliminar el límite creado,2116.75,3206.0,33.98
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Límites,Ingresar en Administrar Límites,3880.0,4620.0,16.02
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Límites,Revisar que la operación afectada por el límite se muestre en el menú Pendiente de Autorización,1242.75,1396.0,10.98
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Anular una operación de Adelanto Petersen,1960.0,1926.0,-1.77
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Anular una operación de Calls Petersen,890.0,911.0,2.31
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Anular una operación de Cambios Petersen,859.75,898.0,4.26
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Anular una operación de Caucion Petersen,790.25,840.0,5.92
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Anular una operación de Cuenta Remunerada Petersen,787.5,788.0,0.06
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Anular una operación de Futuros Petersen,978.75,706.0,-38.63
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Anular una operación de Repos Petersen,918.5,1175.0,21.83
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Anular una operación de Títulos Petersen,887.0,831.0,-6.74
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Dar de alta una operación de Adelantos Petersen,3707.0,3859.0,3.94
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Dar de alta una operación de Calls Petersen,3709.5,3587.0,-3.42
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Dar de alta una operación de Cambios Petersen,14509.0,13031.0,-11.34
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Dar de alta una operación de Caucion Petersen,3467.25,3361.0,-3.16
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Dar de alta una operación de Cuenta Remunerada Petersen,2705.25,3260.0,17.02
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Dar de alta una operación de Futuros Petersen,3630.25,3631.0,0.02
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Dar de alta una operación de Repos Petersen,8495.75,8833.0,3.82
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Dar de alta una operación de Títulos Petersen,4176.5,3822.0,-9.28
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Modificar una operación de Adelanto Petersen,2071.25,1979.0,-4.66
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Modificar una operación de Calls Petersen,2079.5,1978.0,-5.13
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Modificar una operación de Cambios Petersen,2200.75,2060.0,-6.83
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Modificar una operación de Caucion Petersen,2047.75,1823.0,-12.33
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Modificar una operación de Cuenta Remunerada Petersen,1675.0,1683.0,0.48
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Modificar una operación de Futuros Petersen,1898.5,1802.0,-5.36
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Modificar una operación de Repos Petersen,2197.25,2133.0,-3.01
-2026-11-26T10:05:45-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Modificar una operación de Títulos Petersen,2251.0,2035.0,-10.61
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Cashflow,Visualizar el cashflow Banco Central,45603.0,30058.0,-51.72
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Cashflow,Visualizar el cashflow Intradiario,14251.7,14549.0,2.04
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Consultas,Consultar 3000 operaciones,55371.4,43861.0,-26.24
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Consultas,Ingresar en consultas de operaciones,4321.7,4417.0,2.16
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Dashboard,Cambio de vista a Default Mesa,1408.4,1288.0,-9.35
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Dashboard,Cambio de vista a Default Tesorería,1719.6,1297.0,-32.58
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Dashboard,Login y primer ingreso al Dashboard,4684.2,4206.0,-11.37
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Dashboard,Segundo ingreso al Dashboard,1251.9,1100.0,-13.81
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Límites,Agregar un límite para un Call,2012.6,1993.0,-0.98
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Límites,Dar de alta una operación de Call afectada por un límite,100153.8,99499.0,-0.66
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Límites,Eliminar el límite creado,2134.4,3206.0,33.42
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Límites,Ingresar en Administrar Límites,3869.6,4620.0,16.24
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Límites,Revisar que la operación afectada por el límite se muestre en el menú Pendiente de Autorización,1239.3,1396.0,11.22
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Anular una operación de Adelanto Petersen,1989.2,1926.0,-3.28
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Anular una operación de Calls Petersen,890.0,911.0,2.31
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Anular una operación de Cambios Petersen,865.8,898.0,3.59
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Anular una operación de Caucion Petersen,802.7,840.0,4.44
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Anular una operación de Cuenta Remunerada Petersen,787.0,788.0,0.13
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Anular una operación de Futuros Petersen,965.7,706.0,-36.78
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Anular una operación de Repos Petersen,918.2,1175.0,21.86
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Anular una operación de Títulos Petersen,886.8,831.0,-6.71
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Dar de alta una operación de Adelantos Petersen,3988.8,3859.0,-3.36
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Dar de alta una operación de Calls Petersen,3751.2,3587.0,-4.58
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Dar de alta una operación de Cambios Petersen,19504.7,13031.0,-49.68
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Dar de alta una operación de Caucion Petersen,3826.9,3361.0,-13.86
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Dar de alta una operación de Cuenta Remunerada Petersen,2697.1,3260.0,17.27
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Dar de alta una operación de Futuros Petersen,3635.1,3631.0,-0.11
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Dar de alta una operación de Repos Petersen,8494.5,8833.0,3.83
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Dar de alta una operación de Títulos Petersen,4168.2,3822.0,-9.06
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Modificar una operación de Adelanto Petersen,2067.3,1979.0,-4.46
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Modificar una operación de Calls Petersen,2079.2,1978.0,-5.12
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Modificar una operación de Cambios Petersen,2232.1,2060.0,-8.35
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Modificar una operación de Caucion Petersen,2047.9,1823.0,-12.34
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Modificar una operación de Cuenta Remunerada Petersen,1674.8,1683.0,0.49
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Modificar una operación de Futuros Petersen,1941.6,1802.0,-7.75
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Modificar una operación de Repos Petersen,2212.7,2133.0,-3.74
+2026-12-01T10:07:06-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,Modificar una operación de Títulos Petersen,2247.2,2035.0,-10.43
