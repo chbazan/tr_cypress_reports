@@ -1,13 +1,13 @@
 Timestamp,Cliente,Ambiente,Sección,Descripción,Versión,P95 (ms) actual,Cantidad de muestras
-2026-12-01T10:07:06-03:00,Petersen,Testing01,Parametria,Dar de alta configuracion de Bancos,V4.735,1354.2,7
-2026-12-01T10:07:06-03:00,Petersen,Testing01,Parametria,Dar de alta contrapartes de Siopel,V4.735,1459.5,7
-2026-12-01T10:07:06-03:00,Petersen,Testing01,Parametria,Dar de alta parametria de operaciones de cauciones BYMA,V4.735,1970.0,7
-2026-12-01T10:07:06-03:00,Petersen,Testing01,Parametria,Dar de alta parametria de operaciones de titulos BYMA,V4.735,2036.4,7
-2026-12-01T10:07:06-03:00,Petersen,Testing01,Parametria,Eliminar alta configuracion de Bancos,V4.735,418.4,7
-2026-12-01T10:07:06-03:00,Petersen,Testing01,Parametria,Eliminar contrapartes de Siopel,V4.735,1026.7,7
-2026-12-01T10:07:06-03:00,Petersen,Testing01,Parametria,Eliminar parametria de operaciones de cauciones BYMA,V4.735,407.8,7
-2026-12-01T10:07:06-03:00,Petersen,Testing01,Parametria,Eliminar parametria de operaciones de titulos BYMA,V4.735,398.0,7
-2026-12-01T10:07:06-03:00,Petersen,Testing01,Parametria,Ingresar a la parametria de operaciones de cauciones BYMA,V4.735,489.7,7
-2026-12-01T10:07:06-03:00,Petersen,Testing01,Parametria,Ingresar a la parametria de operaciones de titulos BYMA,V4.735,418.5,7
-2026-12-01T10:07:06-03:00,Petersen,Testing01,Parametria,Ingresar en administrar Contrapartes,V4.735,590.8,7
-2026-12-01T10:07:06-03:00,Petersen,Testing01,Parametria,Ingresar en configuraciones de Bancos,V4.735,3647.9,7
+2026-12-03T10:06:19-03:00,Petersen,Testing01,Parametria,Dar de alta configuracion de Bancos,V4.735,1357.85,8
+2026-12-03T10:06:19-03:00,Petersen,Testing01,Parametria,Dar de alta contrapartes de Siopel,V4.735,1631.7,8
+2026-12-03T10:06:19-03:00,Petersen,Testing01,Parametria,Dar de alta parametria de operaciones de cauciones BYMA,V4.735,2017.75,8
+2026-12-03T10:06:19-03:00,Petersen,Testing01,Parametria,Dar de alta parametria de operaciones de titulos BYMA,V4.735,2036.3,8
+2026-12-03T10:06:19-03:00,Petersen,Testing01,Parametria,Eliminar alta configuracion de Bancos,V4.735,421.3,8
+2026-12-03T10:06:19-03:00,Petersen,Testing01,Parametria,Eliminar contrapartes de Siopel,V4.735,1269.75,8
+2026-12-03T10:06:19-03:00,Petersen,Testing01,Parametria,Eliminar parametria de operaciones de cauciones BYMA,V4.735,407.1,8
+2026-12-03T10:06:19-03:00,Petersen,Testing01,Parametria,Eliminar parametria de operaciones de titulos BYMA,V4.735,397.5,8
+2026-12-03T10:06:19-03:00,Petersen,Testing01,Parametria,Ingresar a la parametria de operaciones de cauciones BYMA,V4.735,483.8,8
+2026-12-03T10:06:19-03:00,Petersen,Testing01,Parametria,Ingresar a la parametria de operaciones de titulos BYMA,V4.735,415.75,8
+2026-12-03T10:06:19-03:00,Petersen,Testing01,Parametria,Ingresar en administrar Contrapartes,V4.735,590.6,8
+2026-12-03T10:06:19-03:00,Petersen,Testing01,Parametria,Ingresar en configuraciones de Bancos,V4.735,3664.9,8
