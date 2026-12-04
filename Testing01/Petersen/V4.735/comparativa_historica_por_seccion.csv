@@ -1,6 +1,6 @@
 Timestamp,Cliente,Ambiente,Sección,Versión,P95 (ms) actual,P50 (ms) actual,Stdev (ms) actual,N muestras,P95 (ms) histórico,Porcentaje de mejora/empeora
-2026-12-03T10:06:19-03:00,Petersen,Testing01,Cashflow,V4.735,39744.0,13931.5,10034.38,8,29282.55,-35.73
-2026-12-03T10:06:19-03:00,Petersen,Testing01,Consultas,V4.735,52558.0,22090.5,21586.58,8,41888.8,-25.47
-2026-12-03T10:06:19-03:00,Petersen,Testing01,Dashboard,V4.735,4588.7,1401.5,1336.78,8,3769.65,-21.73
-2026-12-03T10:06:19-03:00,Petersen,Testing01,Límites,V4.735,88756.85,2105.5,34431.93,8,80523.2,-10.23
-2026-12-03T10:06:19-03:00,Petersen,Testing01,Operaciones,V4.735,6217.15,2001.0,2356.96,8,8086.9,23.12
+2026-12-04T10:06:21-03:00,Petersen,Testing01,Cashflow,V4.735,38442.0,13931.5,9540.21,9,29282.55,-31.28
+2026-12-04T10:06:21-03:00,Petersen,Testing01,Consultas,V4.735,51932.8,22047.5,21250.07,9,41888.8,-23.98
+2026-12-04T10:06:21-03:00,Petersen,Testing01,Dashboard,V4.735,4555.5,1396.0,1323.27,9,3769.65,-20.85
+2026-12-04T10:06:21-03:00,Petersen,Testing01,Límites,V4.735,88027.2,2110.0,34356.22,9,80523.2,-9.32
+2026-12-04T10:06:21-03:00,Petersen,Testing01,Operaciones,V4.735,5659.75,2007.5,2290.45,9,8086.9,30.01
