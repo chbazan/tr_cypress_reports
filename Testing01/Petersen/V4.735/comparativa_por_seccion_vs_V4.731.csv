@@ -1,6 +1,6 @@
 Timestamp,Cliente,Ambiente,Versión actual,Versión comparada,Sección,P95 (ms) de la versión actual,P95 (ms) de la versión comparada,Porcentaje de mejora/empeora
-2026-12-08T10:06:23-03:00,Petersen,Testing01,V4.735,V4.731,Cashflow,35652.25,29282.55,-21.75
-2026-12-08T10:06:23-03:00,Petersen,Testing01,V4.735,V4.731,Consultas,50930.65,41888.8,-21.59
-2026-12-08T10:06:23-03:00,Petersen,Testing01,V4.735,V4.731,Dashboard,4513.4,3769.65,-19.73
-2026-12-08T10:06:23-03:00,Petersen,Testing01,V4.735,V4.731,Límites,88684.7,80523.2,-10.14
-2026-12-08T10:06:23-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,4897.9,8086.9,39.43
+2026-12-15T10:06:42-03:00,Petersen,Testing01,V4.735,V4.731,Cashflow,33978.75,29282.55,-16.04
+2026-12-15T10:06:42-03:00,Petersen,Testing01,V4.735,V4.731,Consultas,53357.15,41888.8,-27.38
+2026-12-15T10:06:42-03:00,Petersen,Testing01,V4.735,V4.731,Dashboard,4512.6,3769.65,-19.71
+2026-12-15T10:06:42-03:00,Petersen,Testing01,V4.735,V4.731,Límites,88427.45,80523.2,-9.82
+2026-12-15T10:06:42-03:00,Petersen,Testing01,V4.735,V4.731,Operaciones,4811.1,8086.9,40.51
