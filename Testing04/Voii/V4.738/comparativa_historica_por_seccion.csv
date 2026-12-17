@@ -1,2 +1,2 @@
 Timestamp,Cliente,Ambiente,Sección,Versión,P95 (ms) actual,P50 (ms) actual,Stdev (ms) actual,N muestras,P95 (ms) histórico,Porcentaje de mejora/empeora
-2026-12-16T09:35:09-03:00,Voii,Testing04,Operaciones,V4.738,7377.4,1958.0,2014.1,13,7128.9,-3.49
+2026-12-17T11:44:10-03:00,Voii,Testing04,Operaciones,V4.738,7354.05,1956.5,1984.28,14,7128.9,-3.16
