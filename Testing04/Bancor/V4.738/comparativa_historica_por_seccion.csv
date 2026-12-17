@@ -1,0 +1,2 @@
+Timestamp,Cliente,Ambiente,Sección,Versión,P95 (ms) actual,P50 (ms) actual,Stdev (ms) actual,N muestras,P95 (ms) histórico,Porcentaje de mejora/empeora
+2026-12-17T17:02:05-03:00,Bancor,Testing04,Operaciones,V4.738,6094.0,1749.0,2128.48,1,6711.0,9.19

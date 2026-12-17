@@ -1,0 +1,22 @@
+Timestamp,Cliente,Ambiente,Versión actual,Versión comparada,Sección,Descripción,P95 (ms) de la versión actual,P95 (ms) de la versión comparada,Porcentaje de mejora/empeora
+2026-12-17T17:02:05-03:00,Bancor,Testing04,V4.738,V4.730,Operaciones,Anular una operación de Adelanto,642.0,729.0,11.93
+2026-12-17T17:02:05-03:00,Bancor,Testing04,V4.738,V4.730,Operaciones,Anular una operación de Calls,670.0,786.0,14.76
+2026-12-17T17:02:05-03:00,Bancor,Testing04,V4.738,V4.730,Operaciones,Anular una operación de Cambios,662.0,702.0,5.7
+2026-12-17T17:02:05-03:00,Bancor,Testing04,V4.738,V4.730,Operaciones,Anular una operación de Cuenta Remunerada,670.0,691.0,3.04
+2026-12-17T17:02:05-03:00,Bancor,Testing04,V4.738,V4.730,Operaciones,Anular una operación de Futuros,667.0,703.0,5.12
+2026-12-17T17:02:05-03:00,Bancor,Testing04,V4.738,V4.730,Operaciones,Anular una operación de Repos,749.0,749.0,0.0
+2026-12-17T17:02:05-03:00,Bancor,Testing04,V4.738,V4.730,Operaciones,Anular una operación de Títulos,745.0,766.0,2.74
+2026-12-17T17:02:05-03:00,Bancor,Testing04,V4.738,V4.730,Operaciones,Dar de alta una operación de Adelantos,3395.0,3474.0,2.27
+2026-12-17T17:02:05-03:00,Bancor,Testing04,V4.738,V4.730,Operaciones,Dar de alta una operación de Calls,2860.0,2896.0,1.24
+2026-12-17T17:02:05-03:00,Bancor,Testing04,V4.738,V4.730,Operaciones,Dar de alta una operación de Cambios,9858.0,6971.0,-41.41
+2026-12-17T17:02:05-03:00,Bancor,Testing04,V4.738,V4.730,Operaciones,Dar de alta una operación de Cuenta Remunerada,2020.0,2161.0,6.52
+2026-12-17T17:02:05-03:00,Bancor,Testing04,V4.738,V4.730,Operaciones,Dar de alta una operación de Futuros,2768.0,3046.0,9.13
+2026-12-17T17:02:05-03:00,Bancor,Testing04,V4.738,V4.730,Operaciones,Dar de alta una operación de Repos,6094.0,6711.0,9.19
+2026-12-17T17:02:05-03:00,Bancor,Testing04,V4.738,V4.730,Operaciones,Dar de alta una operación de Títulos,3336.0,3444.0,3.14
+2026-12-17T17:02:05-03:00,Bancor,Testing04,V4.738,V4.730,Operaciones,Modificar una operación de Adelanto,1617.0,1730.0,6.53
+2026-12-17T17:02:05-03:00,Bancor,Testing04,V4.738,V4.730,Operaciones,Modificar una operación de Calls,1749.0,1897.0,7.8
+2026-12-17T17:02:05-03:00,Bancor,Testing04,V4.738,V4.730,Operaciones,Modificar una operación de Cambios,1809.0,1890.0,4.29
+2026-12-17T17:02:05-03:00,Bancor,Testing04,V4.738,V4.730,Operaciones,Modificar una operación de Cuenta Remunerada,1479.0,1542.0,4.09
+2026-12-17T17:02:05-03:00,Bancor,Testing04,V4.738,V4.730,Operaciones,Modificar una operación de Futuros,1619.0,1686.0,3.97
+2026-12-17T17:02:05-03:00,Bancor,Testing04,V4.738,V4.730,Operaciones,Modificar una operación de Repos,1843.0,2000.0,7.85
+2026-12-17T17:02:05-03:00,Bancor,Testing04,V4.738,V4.730,Operaciones,Modificar una operación de Títulos,1838.0,2000.0,8.1
