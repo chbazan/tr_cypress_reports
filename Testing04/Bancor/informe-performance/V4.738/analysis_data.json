@@ -1,0 +1,172 @@
+{
+  "input": {
+    "meta": {
+      "ambiente": "Testing04",
+      "cliente": "Bancor",
+      "version": "V4.738",
+      "version_anterior": "V4.730",
+      "timestamp_informe": "2026-12-17T17:02:06-03:00",
+      "muestras": 1
+    },
+    "resumen": {
+      "total_secciones": 1,
+      "total_acciones": 0,
+      "secciones_con_mejora": 1,
+      "secciones_con_degradacion": 0,
+      "secciones_con_alerta_15pct": 0,
+      "ux_health_score": 100,
+      "secciones_en_sla_critico": 0,
+      "secciones_sobre_umbral": 0
+    },
+    "secciones": [
+      {
+        "seccion": "Operaciones",
+        "p95_actual_s": 6.09,
+        "p95_historico_s": 6.71,
+        "pct_mejora": 9.2,
+        "estado": "mejora",
+        "p50_s": 1.75,
+        "ratio_p95_p50": 3.48,
+        "sla": {
+          "color": "#27ae60",
+          "bg": "#eafaf1",
+          "label": "Dentro de SLA",
+          "icon": "🟢"
+        }
+      }
+    ],
+    "alertas": [],
+    "top_acciones_lentas": [],
+    "top_acciones_rapidas": [],
+    "top_acciones_mejoradas": [],
+    "top_acciones_degradadas": [],
+    "comparativa_version_anterior": [
+      {
+        "seccion": "Operaciones",
+        "p95_actual_s": 6.09,
+        "p95_anterior_s": 6.71,
+        "pct_mejora": 9.2
+      }
+    ],
+    "impacto_cache": [],
+    "tendencia_versiones": [
+      {
+        "version": "V4.715",
+        "p95_global_s": 3.63
+      },
+      {
+        "version": "V4.723",
+        "p95_global_s": 6.62
+      },
+      {
+        "version": "V4.730",
+        "p95_global_s": 6.71
+      },
+      {
+        "version": "V4.738",
+        "p95_global_s": 6.09
+      }
+    ],
+    "nuevas_acciones": [],
+    "impact_ranking": [
+      {
+        "seccion": "Operaciones",
+        "p95_actual_s": 6.09,
+        "n_acciones": 1,
+        "impact_score": 6.1,
+        "estado": "mejora"
+      }
+    ],
+    "tendencias_sostenidas": [],
+    "saltos_abruptos": [
+      {
+        "seccion": "Operaciones",
+        "de_version": "V4.715",
+        "a_version": "V4.723",
+        "de_p95_s": 3.63,
+        "a_p95_s": 6.62,
+        "pct_salto": 82.4
+      }
+    ],
+    "saltos_abruptos_acciones": [
+      {
+        "seccion": "Operaciones",
+        "accion": "Dar de alta una operación de Cambios",
+        "de_version": "V4.715",
+        "a_version": "V4.723",
+        "de_p95_s": 3.03,
+        "a_p95_s": 7.22,
+        "pct_salto": 138.3
+      }
+    ],
+    "tendencias_acciones_por_seccion": {
+      "Operaciones": {
+        "n_improved": 0,
+        "n_degraded": 1,
+        "total_with_history": 21,
+        "pct_improved": 0.0,
+        "pct_degraded": 4.8,
+        "best_improvement": {
+          "accion": "Anular una operación de Calls",
+          "pct": -14.76,
+          "de_p95_s": 0.79,
+          "a_p95_s": 0.67,
+          "de_version": "V4.730",
+          "a_version": "V4.738"
+        },
+        "worst_degradation": {
+          "accion": "Dar de alta una operación de Cambios",
+          "pct": 41.41,
+          "de_p95_s": 6.97,
+          "a_p95_s": 9.86,
+          "de_version": "V4.730",
+          "a_version": "V4.738"
+        }
+      }
+    },
+    "acciones_discontinuadas_con_tendencia": [],
+    "secc_dropout_bias": [],
+    "acciones_persistentemente_lentas": [],
+    "acciones_comportamiento_cronico": []
+  },
+  "conclusions": {
+    "estado_general": "bueno",
+    "resumen_ejecutivo": "Análisis de Bancor / V4.738 (Testing04) con 1 muestras. 1 de 1 secciones muestran mejoras, 0 degradaciones. Sin alertas de degradación crítica.",
+    "escalar": {
+      "titulo": "No hay alertas críticas en esta versión",
+      "detalle": "Ninguna sección superó el umbral de degradación del 15% respecto al histórico acumulado."
+    },
+    "investigar": {
+      "titulo": "Sin datos de acciones lentas",
+      "detalle": "No hay datos comparativos suficientes aún."
+    },
+    "optimizar": {
+      "titulo": "Acumular muestras para detectar tendencias",
+      "detalle": "Con 1 muestras el P95 se estabiliza. Ejecutar más corridas para mayor confianza."
+    },
+    "hallazgos": [
+      {
+        "tipo": "mejora",
+        "seccion": "Operaciones",
+        "descripcion": "P95 mejoró significativamente respecto al histórico",
+        "evidencia": "Histórico: 6.71s → Actual: 6.09s (+9.2%)"
+      }
+    ],
+    "causa_raiz": [],
+    "recomendaciones": [
+      {
+        "prioridad": "P1",
+        "seccion": "Operaciones",
+        "accion": "Revisar qué se deployó/cambió en \"Dar de alta una operación de Cambios\" en Operaciones entre V4.715 y V4.723 — el salto es puntual, no gradual",
+        "evidencia": "P95 saltó de 3.03s a 7.22s (+138.3%) en una sola versión"
+      },
+      {
+        "prioridad": "P3",
+        "seccion": "General",
+        "accion": "Acumular más muestras para consolidar baseline de esta versión",
+        "evidencia": "Con 1 muestras, ≥5 dan P95 más estable y confiable"
+      }
+    ]
+  },
+  "ai_model": null
+}
