@@ -1,23 +1,4 @@
 Timestamp,Sección,Descripción,P95 (ms)
-2025-12-17T10:10:18-03:00,Cashflow,Visualizar el cashflow Banco Central,17585.0
-2025-12-17T10:10:18-03:00,Cashflow,Visualizar el cashflow Intradiario,16815.0
-2025-12-17T10:10:18-03:00,Consultas,Consultar 3000 operaciones,69787.0
-2025-12-17T10:10:18-03:00,Consultas,Ingresar en consultas de operaciones,4150.0
-2025-12-17T10:10:18-03:00,Dashboard,Cambio de vista a Default Mesa,1307.0
-2025-12-17T10:10:18-03:00,Dashboard,Cambio de vista a Default Tesorería,1405.0
-2025-12-17T10:10:18-03:00,Dashboard,Login y primer ingreso al Dashboard,8141.0
-2025-12-17T10:10:18-03:00,Dashboard,Segundo ingreso al Dashboard,1096.0
-2025-12-17T10:10:18-03:00,Límites,Agregar un límite para un Call,2092.0
-2025-12-17T10:10:18-03:00,Límites,Dar de alta una operación de Call afectada por un límite,88959.0
-2025-12-17T10:10:18-03:00,Límites,Eliminar el límite creado,2258.0
-2025-12-17T10:10:18-03:00,Límites,Ingresar en Administrar Límites,3509.0
-2025-12-17T10:10:18-03:00,Límites,Revisar que la operación afectada por el límite se muestre en el menú Pendiente de Autorización,1205.0
-2025-12-17T10:10:18-03:00,Operaciones,Anular una operación de Repos,983.0
-2025-12-17T10:10:18-03:00,Operaciones,Anular una operación de Títulos,866.0
-2025-12-17T10:10:18-03:00,Operaciones,Dar de alta una operación de Repos,10605.0
-2025-12-17T10:10:18-03:00,Operaciones,Dar de alta una operación de Títulos,4867.0
-2025-12-17T10:10:18-03:00,Operaciones,Modificar una operación de Repos,2550.0
-2025-12-17T10:10:18-03:00,Operaciones,Modificar una operación de Títulos,2334.0
 2025-12-18T10:08:51-03:00,Cashflow,Visualizar el cashflow Banco Central,18266.0
 2025-12-18T10:08:51-03:00,Cashflow,Visualizar el cashflow Intradiario,17256.0
 2025-12-18T10:08:51-03:00,Consultas,Consultar 3000 operaciones,64922.0
@@ -2508,3 +2489,52 @@ Timestamp,Sección,Descripción,P95 (ms)
 2026-12-17T10:06:51-03:00,Parametria,Ingresar a la parametria de operaciones de titulos BYMA,359.0
 2026-12-17T10:06:51-03:00,Parametria,Ingresar en administrar Contrapartes,516.0
 2026-12-17T10:06:51-03:00,Parametria,Ingresar en configuraciones de Bancos,3701.0
+2026-12-18T10:06:36-03:00,Cashflow,Visualizar el cashflow Banco Central,6873.0
+2026-12-18T10:06:36-03:00,Cashflow,Visualizar el cashflow Intradiario,14119.0
+2026-12-18T10:06:36-03:00,Consultas,Consultar 3000 operaciones,40068.0
+2026-12-18T10:06:36-03:00,Consultas,Ingresar en consultas de operaciones,3630.0
+2026-12-18T10:06:36-03:00,Dashboard,Cambio de vista a Default Mesa,1344.0
+2026-12-18T10:06:36-03:00,Dashboard,Cambio de vista a Default Tesorería,1332.0
+2026-12-18T10:06:36-03:00,Dashboard,Login y primer ingreso al Dashboard,4064.0
+2026-12-18T10:06:36-03:00,Dashboard,Segundo ingreso al Dashboard,1216.0
+2026-12-18T10:06:36-03:00,Límites,Agregar un límite para un Call,1855.0
+2026-12-18T10:06:36-03:00,Límites,Dar de alta una operación de Call afectada por un límite,86570.0
+2026-12-18T10:06:36-03:00,Límites,Eliminar el límite creado,2113.0
+2026-12-18T10:06:36-03:00,Límites,Ingresar en Administrar Límites,3644.0
+2026-12-18T10:06:36-03:00,Límites,Revisar que la operación afectada por el límite se muestre en el menú Pendiente de Autorización,1188.0
+2026-12-18T10:06:36-03:00,Operaciones,Anular una operación de Adelanto Petersen,2014.0
+2026-12-18T10:06:36-03:00,Operaciones,Anular una operación de Calls Petersen,918.0
+2026-12-18T10:06:36-03:00,Operaciones,Anular una operación de Cambios Petersen,781.0
+2026-12-18T10:06:36-03:00,Operaciones,Anular una operación de Caucion Petersen,750.0
+2026-12-18T10:06:36-03:00,Operaciones,Anular una operación de Cuenta Remunerada Petersen,715.0
+2026-12-18T10:06:36-03:00,Operaciones,Anular una operación de Futuros Petersen,766.0
+2026-12-18T10:06:36-03:00,Operaciones,Anular una operación de Repos Petersen,897.0
+2026-12-18T10:06:36-03:00,Operaciones,Anular una operación de Títulos Petersen,837.0
+2026-12-18T10:06:36-03:00,Operaciones,Dar de alta una operación de Adelantos Petersen,3514.0
+2026-12-18T10:06:36-03:00,Operaciones,Dar de alta una operación de Calls Petersen,3568.0
+2026-12-18T10:06:36-03:00,Operaciones,Dar de alta una operación de Cambios Petersen,4402.0
+2026-12-18T10:06:36-03:00,Operaciones,Dar de alta una operación de Caucion Petersen,3280.0
+2026-12-18T10:06:36-03:00,Operaciones,Dar de alta una operación de Cuenta Remunerada Petersen,2568.0
+2026-12-18T10:06:36-03:00,Operaciones,Dar de alta una operación de Futuros Petersen,3459.0
+2026-12-18T10:06:36-03:00,Operaciones,Dar de alta una operación de Repos Petersen,7366.0
+2026-12-18T10:06:36-03:00,Operaciones,Dar de alta una operación de Títulos Petersen,3846.0
+2026-12-18T10:06:36-03:00,Operaciones,Modificar una operación de Adelanto Petersen,2161.0
+2026-12-18T10:06:36-03:00,Operaciones,Modificar una operación de Calls Petersen,1920.0
+2026-12-18T10:06:36-03:00,Operaciones,Modificar una operación de Cambios Petersen,2193.0
+2026-12-18T10:06:36-03:00,Operaciones,Modificar una operación de Caucion Petersen,1826.0
+2026-12-18T10:06:36-03:00,Operaciones,Modificar una operación de Cuenta Remunerada Petersen,1667.0
+2026-12-18T10:06:36-03:00,Operaciones,Modificar una operación de Futuros Petersen,1744.0
+2026-12-18T10:06:36-03:00,Operaciones,Modificar una operación de Repos Petersen,2095.0
+2026-12-18T10:06:36-03:00,Operaciones,Modificar una operación de Títulos Petersen,2090.0
+2026-12-18T10:06:36-03:00,Parametria,Dar de alta configuracion de Bancos,1190.0
+2026-12-18T10:06:36-03:00,Parametria,Dar de alta contrapartes de Siopel,1369.0
+2026-12-18T10:06:36-03:00,Parametria,Dar de alta parametria de operaciones de cauciones BYMA,1812.0
+2026-12-18T10:06:36-03:00,Parametria,Dar de alta parametria de operaciones de titulos BYMA,1868.0
+2026-12-18T10:06:36-03:00,Parametria,Eliminar alta configuracion de Bancos,399.0
+2026-12-18T10:06:36-03:00,Parametria,Eliminar contrapartes de Siopel,857.0
+2026-12-18T10:06:36-03:00,Parametria,Eliminar parametria de operaciones de cauciones BYMA,335.0
+2026-12-18T10:06:36-03:00,Parametria,Eliminar parametria de operaciones de titulos BYMA,356.0
+2026-12-18T10:06:36-03:00,Parametria,Ingresar a la parametria de operaciones de cauciones BYMA,341.0
+2026-12-18T10:06:36-03:00,Parametria,Ingresar a la parametria de operaciones de titulos BYMA,333.0
+2026-12-18T10:06:36-03:00,Parametria,Ingresar en administrar Contrapartes,509.0
+2026-12-18T10:06:36-03:00,Parametria,Ingresar en configuraciones de Bancos,3279.0
