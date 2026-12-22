@@ -440,3 +440,24 @@ Timestamp,Sección,Descripción,P95 (ms)
 2026-12-21T09:35:30-03:00,Operaciones,Modificar una operación de Futuros,1797.0
 2026-12-21T09:35:30-03:00,Operaciones,Modificar una operación de Repos,2114.0
 2026-12-21T09:35:30-03:00,Operaciones,Modificar una operación de Títulos,2204.0
+2026-12-22T09:35:28-03:00,Operaciones,Anular una operación de Adelanto,979.0
+2026-12-22T09:35:28-03:00,Operaciones,Anular una operación de Calls,762.0
+2026-12-22T09:35:28-03:00,Operaciones,Anular una operación de Cambios,735.0
+2026-12-22T09:35:28-03:00,Operaciones,Anular una operación de Caucion,915.0
+2026-12-22T09:35:28-03:00,Operaciones,Anular una operación de Futuros,714.0
+2026-12-22T09:35:28-03:00,Operaciones,Anular una operación de Repos,962.0
+2026-12-22T09:35:28-03:00,Operaciones,Anular una operación de Títulos,824.0
+2026-12-22T09:35:28-03:00,Operaciones,Dar de alta una operación de Adelantos,3356.0
+2026-12-22T09:35:28-03:00,Operaciones,Dar de alta una operación de Calls,3242.0
+2026-12-22T09:35:28-03:00,Operaciones,Dar de alta una operación de Cambios,3495.0
+2026-12-22T09:35:28-03:00,Operaciones,Dar de alta una operación de Caucion,3529.0
+2026-12-22T09:35:28-03:00,Operaciones,Dar de alta una operación de Futuros,3715.0
+2026-12-22T09:35:28-03:00,Operaciones,Dar de alta una operación de Repos,7363.0
+2026-12-22T09:35:28-03:00,Operaciones,Dar de alta una operación de Títulos,4015.0
+2026-12-22T09:35:28-03:00,Operaciones,Modificar una operación de Adelanto,1709.0
+2026-12-22T09:35:28-03:00,Operaciones,Modificar una operación de Calls,1965.0
+2026-12-22T09:35:28-03:00,Operaciones,Modificar una operación de Cambios,1953.0
+2026-12-22T09:35:28-03:00,Operaciones,Modificar una operación de Caucion,2141.0
+2026-12-22T09:35:28-03:00,Operaciones,Modificar una operación de Futuros,1708.0
+2026-12-22T09:35:28-03:00,Operaciones,Modificar una operación de Repos,1972.0
+2026-12-22T09:35:28-03:00,Operaciones,Modificar una operación de Títulos,2463.0
