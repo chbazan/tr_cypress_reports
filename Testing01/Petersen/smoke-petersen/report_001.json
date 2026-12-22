@@ -5,9 +5,9 @@
     "passes": 2,
     "pending": 0,
     "failures": 0,
-    "start": "2026-12-18T13:02:08.723Z",
-    "end": "2026-12-18T13:02:32.313Z",
-    "duration": 23590,
+    "start": "2026-12-22T12:43:37.660Z",
+    "end": "2026-12-22T12:44:05.252Z",
+    "duration": 27592,
     "testsRegistered": 2,
     "passPercent": 100,
     "pendingPercent": 0,
@@ -18,7 +18,7 @@
   },
   "results": [
     {
-      "uuid": "4966704a-91d1-45ec-b70f-bbeae96cf512",
+      "uuid": "671e4a34-f5f3-4173-abb4-833c2e36f450",
       "title": "",
       "fullFile": "cypress/e2e/smoke/petersen/02_cashflow.cy.js",
       "file": "cypress/e2e/smoke/petersen/02_cashflow.cy.js",
@@ -27,7 +27,7 @@
       "tests": [],
       "suites": [
         {
-          "uuid": "d074d4b6-062d-4fa0-9d44-14534184c432",
+          "uuid": "5b2fa98d-ef78-4241-a238-e0aaab6e4f69",
           "title": "Cashflow",
           "fullFile": "",
           "file": "",
@@ -38,17 +38,17 @@
               "title": "Visualizar el cashflow Banco Central",
               "fullTitle": "Cashflow Visualizar el cashflow Banco Central",
               "timedOut": null,
-              "duration": 6873,
+              "duration": 10996,
               "state": "passed",
-              "speed": "medium",
+              "speed": "slow",
               "pass": true,
               "fail": false,
               "pending": false,
               "context": null,
               "code": "cy.visualizarCashflow(\"Banco Central\");",
               "err": {},
-              "uuid": "a45a7c4c-5351-436c-8569-63147bf8e03c",
-              "parentUUID": "d074d4b6-062d-4fa0-9d44-14534184c432",
+              "uuid": "58239925-06fd-45fb-afbe-4b4451688da9",
+              "parentUUID": "5b2fa98d-ef78-4241-a238-e0aaab6e4f69",
               "isHook": false,
               "skipped": false
             },
@@ -56,7 +56,7 @@
               "title": "Visualizar el cashflow Intradiario",
               "fullTitle": "Cashflow Visualizar el cashflow Intradiario",
               "timedOut": null,
-              "duration": 14119,
+              "duration": 13836,
               "state": "passed",
               "speed": "slow",
               "pass": true,
@@ -65,21 +65,21 @@
               "context": null,
               "code": "cy.visualizarCashflow(\"Intradiario\");",
               "err": {},
-              "uuid": "3a4cc645-c43b-48ce-9b8a-f5ce17fec350",
-              "parentUUID": "d074d4b6-062d-4fa0-9d44-14534184c432",
+              "uuid": "47d96baf-28e5-4612-aafa-2b143e1f587a",
+              "parentUUID": "5b2fa98d-ef78-4241-a238-e0aaab6e4f69",
               "isHook": false,
               "skipped": false
             }
           ],
           "suites": [],
           "passes": [
-            "a45a7c4c-5351-436c-8569-63147bf8e03c",
-            "3a4cc645-c43b-48ce-9b8a-f5ce17fec350"
+            "58239925-06fd-45fb-afbe-4b4451688da9",
+            "47d96baf-28e5-4612-aafa-2b143e1f587a"
           ],
           "failures": [],
           "pending": [],
           "skipped": [],
-          "duration": 20992,
+          "duration": 24832,
           "root": false,
           "rootEmpty": false,
           "_timeout": 2000
