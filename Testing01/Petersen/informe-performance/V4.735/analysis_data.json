@@ -5,8 +5,8 @@
       "cliente": "Petersen",
       "version": "V4.735",
       "version_anterior": "V4.731",
-      "timestamp_informe": "2026-12-22T10:06:07-03:00",
-      "muestras": 17
+      "timestamp_informe": "2026-12-23T10:07:05-03:00",
+      "muestras": 18
     },
     "resumen": {
       "total_secciones": 5,
@@ -21,12 +21,12 @@
     "secciones": [
       {
         "seccion": "Cashflow",
-        "p95_actual_s": 25.61,
+        "p95_actual_s": 23.94,
         "p95_historico_s": 29.28,
-        "pct_mejora": 12.5,
+        "pct_mejora": 18.2,
         "estado": "mejora",
         "p50_s": 13.67,
-        "ratio_p95_p50": 1.87,
+        "ratio_p95_p50": 1.75,
         "sla": {
           "color": "#27ae60",
           "bg": "#eafaf1",
@@ -36,12 +36,12 @@
       },
       {
         "seccion": "Consultas",
-        "p95_actual_s": 51.97,
+        "p95_actual_s": 51.69,
         "p95_historico_s": 41.89,
-        "pct_mejora": -24.1,
+        "pct_mejora": -23.4,
         "estado": "degradacion",
         "p50_s": 39.2,
-        "ratio_p95_p50": 1.33,
+        "ratio_p95_p50": 1.32,
         "sla": {
           "color": "#27ae60",
           "bg": "#eafaf1",
@@ -51,12 +51,12 @@
       },
       {
         "seccion": "Dashboard",
-        "p95_actual_s": 4.45,
+        "p95_actual_s": 4.44,
         "p95_historico_s": 3.77,
-        "pct_mejora": -18.2,
+        "pct_mejora": -17.8,
         "estado": "degradacion",
         "p50_s": 1.4,
-        "ratio_p95_p50": 3.18,
+        "ratio_p95_p50": 3.17,
         "sla": {
           "color": "#27ae60",
           "bg": "#eafaf1",
@@ -66,12 +66,12 @@
       },
       {
         "seccion": "Límites",
-        "p95_actual_s": 88.21,
+        "p95_actual_s": 88.0,
         "p95_historico_s": 80.52,
-        "pct_mejora": -9.6,
+        "pct_mejora": -9.3,
         "estado": "degradacion",
         "p50_s": 2.1,
-        "ratio_p95_p50": 42.0,
+        "ratio_p95_p50": 41.91,
         "sla": {
           "color": "#e67e22",
           "bg": "#fef5e7",
@@ -81,12 +81,12 @@
       },
       {
         "seccion": "Operaciones",
-        "p95_actual_s": 4.51,
+        "p95_actual_s": 4.5,
         "p95_historico_s": 8.09,
-        "pct_mejora": 44.2,
+        "pct_mejora": 44.4,
         "estado": "mejora",
         "p50_s": 2.0,
-        "ratio_p95_p50": 2.26,
+        "ratio_p95_p50": 2.25,
         "sla": {
           "color": "#27ae60",
           "bg": "#eafaf1",
@@ -98,13 +98,13 @@
     "alertas": [
       {
         "seccion": "Consultas",
-        "pct_degradacion": -24.1,
-        "p95_actual_s": 51.97
+        "pct_degradacion": -23.4,
+        "p95_actual_s": 51.69
       },
       {
         "seccion": "Dashboard",
-        "pct_degradacion": -18.2,
-        "p95_actual_s": 4.45
+        "pct_degradacion": -17.8,
+        "p95_actual_s": 4.44
       }
     ],
     "top_acciones_lentas": [],
@@ -114,33 +114,33 @@
     "comparativa_version_anterior": [
       {
         "seccion": "Cashflow",
-        "p95_actual_s": 25.61,
+        "p95_actual_s": 23.94,
         "p95_anterior_s": 29.28,
-        "pct_mejora": 12.5
+        "pct_mejora": 18.2
       },
       {
         "seccion": "Consultas",
-        "p95_actual_s": 51.97,
+        "p95_actual_s": 51.69,
         "p95_anterior_s": 41.89,
-        "pct_mejora": -24.1
+        "pct_mejora": -23.4
       },
       {
         "seccion": "Dashboard",
-        "p95_actual_s": 4.45,
+        "p95_actual_s": 4.44,
         "p95_anterior_s": 3.77,
-        "pct_mejora": -18.2
+        "pct_mejora": -17.8
       },
       {
         "seccion": "Límites",
-        "p95_actual_s": 88.21,
+        "p95_actual_s": 88.0,
         "p95_anterior_s": 80.52,
-        "pct_mejora": -9.6
+        "pct_mejora": -9.3
       },
       {
         "seccion": "Operaciones",
-        "p95_actual_s": 4.51,
+        "p95_actual_s": 4.5,
         "p95_anterior_s": 8.09,
-        "pct_mejora": 44.2
+        "pct_mejora": 44.4
       }
     ],
     "impacto_cache": [],
@@ -159,19 +159,19 @@
       },
       {
         "version": "V4.735",
-        "p95_global_s": 14.9
+        "p95_global_s": 14.37
       }
     ],
     "nuevas_acciones": [
       {
         "seccion": "Parametria",
         "descripcion": "Dar de alta configuracion de Bancos",
-        "p95_s": 1.34
+        "p95_s": 1.33
       },
       {
         "seccion": "Parametria",
         "descripcion": "Dar de alta contrapartes de Siopel",
-        "p95_s": 1.52
+        "p95_s": 1.5
       },
       {
         "seccion": "Parametria",
@@ -191,7 +191,7 @@
       {
         "seccion": "Parametria",
         "descripcion": "Eliminar contrapartes de Siopel",
-        "p95_s": 1.11
+        "p95_s": 1.09
       },
       {
         "seccion": "Parametria",
@@ -206,7 +206,7 @@
       {
         "seccion": "Parametria",
         "descripcion": "Ingresar a la parametria de operaciones de cauciones BYMA",
-        "p95_s": 0.41
+        "p95_s": 0.4
       },
       {
         "seccion": "Parametria",
@@ -217,38 +217,38 @@
     "impact_ranking": [
       {
         "seccion": "Límites",
-        "p95_actual_s": 88.21,
+        "p95_actual_s": 88.0,
         "n_acciones": 1,
-        "impact_score": 88.2,
+        "impact_score": 88.0,
         "estado": "degradacion"
       },
       {
         "seccion": "Consultas",
-        "p95_actual_s": 51.97,
+        "p95_actual_s": 51.69,
         "n_acciones": 1,
-        "impact_score": 52.0,
+        "impact_score": 51.7,
         "estado": "degradacion"
       },
       {
         "seccion": "Cashflow",
-        "p95_actual_s": 25.61,
+        "p95_actual_s": 23.94,
         "n_acciones": 1,
-        "impact_score": 25.6,
+        "impact_score": 23.9,
+        "estado": "mejora"
+      },
+      {
+        "seccion": "Operaciones",
+        "p95_actual_s": 4.5,
+        "n_acciones": 1,
+        "impact_score": 4.5,
         "estado": "mejora"
       },
       {
         "seccion": "Dashboard",
-        "p95_actual_s": 4.45,
+        "p95_actual_s": 4.44,
         "n_acciones": 1,
-        "impact_score": 4.5,
+        "impact_score": 4.4,
         "estado": "degradacion"
-      },
-      {
-        "seccion": "Operaciones",
-        "p95_actual_s": 4.51,
-        "n_acciones": 1,
-        "impact_score": 4.5,
-        "estado": "mejora"
       }
     ],
     "tendencias_sostenidas": [],
@@ -257,16 +257,16 @@
     "tendencias_acciones_por_seccion": {
       "Dashboard": {
         "n_improved": 0,
-        "n_degraded": 1,
+        "n_degraded": 2,
         "total_with_history": 4,
         "pct_improved": 0.0,
-        "pct_degraded": 25.0,
+        "pct_degraded": 50.0,
         "best_improvement": null,
         "worst_degradation": {
-          "accion": "Cambio de vista a Default Tesorería",
-          "pct": 22.25,
-          "de_p95_s": 1.3,
-          "a_p95_s": 1.59,
+          "accion": "Segundo ingreso al Dashboard",
+          "pct": 22.42,
+          "de_p95_s": 1.1,
+          "a_p95_s": 1.35,
           "de_version": "V4.731",
           "a_version": "V4.735"
         }
@@ -280,32 +280,32 @@
         "best_improvement": null,
         "worst_degradation": {
           "accion": "Visualizar el cashflow Banco Central",
-          "pct": 30.06,
+          "pct": 27.89,
           "de_p95_s": 30.06,
-          "a_p95_s": 39.09,
+          "a_p95_s": 38.44,
           "de_version": "V4.731",
           "a_version": "V4.735"
         }
       },
       "Operaciones": {
-        "n_improved": 0,
-        "n_degraded": 1,
+        "n_improved": 1,
+        "n_degraded": 2,
         "total_with_history": 24,
-        "pct_improved": 0.0,
-        "pct_degraded": 4.2,
+        "pct_improved": 4.2,
+        "pct_degraded": 8.3,
         "best_improvement": {
           "accion": "Dar de alta una operación de Cuenta Remunerada Petersen",
-          "pct": -19.77,
+          "pct": -20.02,
           "de_p95_s": 3.26,
-          "a_p95_s": 2.62,
+          "a_p95_s": 2.61,
           "de_version": "V4.731",
           "a_version": "V4.735"
         },
         "worst_degradation": {
           "accion": "Dar de alta una operación de Cambios Petersen",
-          "pct": 39.74,
+          "pct": 38.74,
           "de_p95_s": 13.03,
-          "a_p95_s": 18.21,
+          "a_p95_s": 18.08,
           "de_version": "V4.731",
           "a_version": "V4.735"
         }
@@ -318,15 +318,15 @@
         "pct_degraded": 0.0,
         "best_improvement": {
           "accion": "Eliminar el límite creado",
-          "pct": -31.22,
+          "pct": -31.33,
           "de_p95_s": 3.21,
-          "a_p95_s": 2.21,
+          "a_p95_s": 2.2,
           "de_version": "V4.731",
           "a_version": "V4.735"
         },
         "worst_degradation": {
           "accion": "Agregar un límite para un Call",
-          "pct": 0.91,
+          "pct": 0.87,
           "de_p95_s": 1.99,
           "a_p95_s": 2.01,
           "de_version": "V4.731",
@@ -341,7 +341,7 @@
         "pct_degraded": 50.0,
         "best_improvement": {
           "accion": "Ingresar en consultas de operaciones",
-          "pct": -1.52,
+          "pct": -1.54,
           "de_p95_s": 4.42,
           "a_p95_s": 4.35,
           "de_version": "V4.731",
@@ -349,9 +349,9 @@
         },
         "worst_degradation": {
           "accion": "Consultar 3000 operaciones",
-          "pct": 24.18,
+          "pct": 23.79,
           "de_p95_s": 43.86,
-          "a_p95_s": 54.47,
+          "a_p95_s": 54.29,
           "de_version": "V4.731",
           "a_version": "V4.735"
         }
@@ -373,7 +373,7 @@
   },
   "conclusions": {
     "estado_general": "critico",
-    "resumen_ejecutivo": "Análisis de Petersen / V4.735 (Testing01) con 17 muestras. 2 de 5 secciones muestran mejoras, 3 degradaciones. ⚠️ 2 sección(es) con alerta >15% vs histórico — la más crítica es Consultas (-24.1%).",
+    "resumen_ejecutivo": "Análisis de Petersen / V4.735 (Testing01) con 18 muestras. 2 de 5 secciones muestran mejoras, 3 degradaciones. ⚠️ 2 sección(es) con alerta >15% vs histórico — la más crítica es Consultas (-23.4%).",
     "escalar": {
       "titulo": "\"Dar de alta una operación de Call afectada por un límit\" en Límites — 4 de 4 versiones sobre el umbral",
       "detalle": "P95 de 95.99s, nunca resuelto en 4 versiones consecutivas medidas. Es más grave que una degradación puntual: el problema no se resuelve solo."
@@ -384,7 +384,7 @@
     },
     "optimizar": {
       "titulo": "Acumular muestras para detectar tendencias",
-      "detalle": "Con 17 muestras el P95 se estabiliza. Ejecutar más corridas para mayor confianza."
+      "detalle": "Con 18 muestras el P95 se estabiliza. Ejecutar más corridas para mayor confianza."
     },
     "hallazgos": [
       {
@@ -397,39 +397,45 @@
         "tipo": "mejora",
         "seccion": "Operaciones",
         "descripcion": "Recuperación notable vs V4.731",
-        "evidencia": "8.09s → 4.51s (+44.2%)"
+        "evidencia": "8.09s → 4.5s (+44.4%)"
       },
       {
         "tipo": "mejora",
         "seccion": "Cashflow",
         "descripcion": "P95 mejoró significativamente respecto al histórico",
-        "evidencia": "Histórico: 29.28s → Actual: 25.61s (+12.5%)"
+        "evidencia": "Histórico: 29.28s → Actual: 23.94s (+18.2%)"
       },
       {
         "tipo": "alerta",
         "seccion": "Consultas",
         "descripcion": "P95 empeoró respecto al histórico",
-        "evidencia": "Histórico: 41.89s → Actual: 51.97s (-24.1%)"
+        "evidencia": "Histórico: 41.89s → Actual: 51.69s (-23.4%)"
       },
       {
         "tipo": "alerta",
         "seccion": "Dashboard",
         "descripcion": "P95 empeoró respecto al histórico",
-        "evidencia": "Histórico: 3.77s → Actual: 4.45s (-18.2%)"
+        "evidencia": "Histórico: 3.77s → Actual: 4.44s (-17.8%)"
+      },
+      {
+        "tipo": "alerta",
+        "seccion": "Dashboard",
+        "descripcion": "2 acciones empeoraron significativamente vs versión anterior",
+        "evidencia": "2 de 4 acciones empeoraron ≥20% respecto a la versión anterior — peor caso: Segundo ingreso al Dashboard: 1.1s → 1.35s (+22.42%)"
       }
     ],
     "causa_raiz": [
       {
-        "seccion": "Dashboard",
+        "seccion": "Consultas",
         "hipotesis": [
-          "La acción con mayor impacto dentro de la sección es \"Cambio de vista a Default Tesorería\": 1.3s → 1.59s (+22.25%) entre V4.731 y V4.735 (degradación vs. versión anterior).",
+          "La acción con mayor impacto dentro de la sección es \"Consultar 3000 operaciones\": 43.86s → 54.29s (+23.79%) entre V4.731 y V4.735 (degradación vs. versión anterior).",
           "Revisar qué cambió puntualmente en esa acción entre esas versiones (código, datos de prueba, dependencias o infraestructura) — no hay información de deploys/commits disponible en este análisis para confirmar la causa, sólo el patrón de tiempos."
         ]
       },
       {
-        "seccion": "Consultas",
+        "seccion": "Dashboard",
         "hipotesis": [
-          "La acción con mayor impacto dentro de la sección es \"Consultar 3000 operaciones\": 43.86s → 54.47s (+24.18%) entre V4.731 y V4.735 (degradación vs. versión anterior).",
+          "La acción con mayor impacto dentro de la sección es \"Segundo ingreso al Dashboard\": 1.1s → 1.35s (+22.42%) entre V4.731 y V4.735 (degradación vs. versión anterior).",
           "Revisar qué cambió puntualmente en esa acción entre esas versiones (código, datos de prueba, dependencias o infraestructura) — no hay información de deploys/commits disponible en este análisis para confirmar la causa, sólo el patrón de tiempos."
         ]
       }
@@ -445,19 +451,19 @@
         "prioridad": "P1",
         "seccion": "Consultas",
         "accion": "Investigar degradación crítica en Consultas — foco en \"Consultar 3000 operaciones\", la acción con mayor variación dentro de la sección",
-        "evidencia": "Degradación del 24.1% respecto al histórico"
+        "evidencia": "Degradación del 23.4% respecto al histórico"
       },
       {
         "prioridad": "P1",
         "seccion": "Dashboard",
-        "accion": "Investigar degradación crítica en Dashboard — foco en \"Cambio de vista a Default Tesorería\", la acción con mayor variación dentro de la sección",
-        "evidencia": "Degradación del 18.2% respecto al histórico"
+        "accion": "Investigar degradación crítica en Dashboard — foco en \"Segundo ingreso al Dashboard\", la acción con mayor variación dentro de la sección",
+        "evidencia": "Degradación del 17.8% respecto al histórico"
       },
       {
         "prioridad": "P3",
         "seccion": "General",
         "accion": "Acumular más muestras para consolidar baseline de esta versión",
-        "evidencia": "Con 17 muestras, ≥5 dan P95 más estable y confiable"
+        "evidencia": "Con 18 muestras, ≥5 dan P95 más estable y confiable"
       }
     ]
   },
