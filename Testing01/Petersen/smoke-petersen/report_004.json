@@ -5,9 +5,9 @@
     "passes": 2,
     "pending": 0,
     "failures": 0,
-    "start": "2026-12-23T13:05:39.958Z",
-    "end": "2026-12-23T13:06:32.283Z",
-    "duration": 52325,
+    "start": "2026-12-24T13:05:14.300Z",
+    "end": "2026-12-24T13:06:01.150Z",
+    "duration": 46850,
     "testsRegistered": 2,
     "passPercent": 100,
     "pendingPercent": 0,
@@ -18,7 +18,7 @@
   },
   "results": [
     {
-      "uuid": "7ccff847-484b-4f8d-9269-69613172bff4",
+      "uuid": "e3230b55-e559-4652-a368-e18ac5ff26c0",
       "title": "",
       "fullFile": "cypress/e2e/smoke/petersen/05_consultas.cy.js",
       "file": "cypress/e2e/smoke/petersen/05_consultas.cy.js",
@@ -27,7 +27,7 @@
       "tests": [],
       "suites": [
         {
-          "uuid": "bf089c8f-8906-4d19-8e91-17aa0c84eb6b",
+          "uuid": "ca19d31b-718c-4b44-aa39-173f710dea14",
           "title": "Consultas",
           "fullFile": "",
           "file": "",
@@ -38,7 +38,7 @@
               "title": "Ingresar en consultas de operaciones",
               "fullTitle": "Consultas Ingresar en consultas de operaciones",
               "timedOut": null,
-              "duration": 3805,
+              "duration": 3625,
               "state": "passed",
               "speed": "fast",
               "pass": true,
@@ -47,8 +47,8 @@
               "context": null,
               "code": "cy.ingresarConsultasOperaciones();",
               "err": {},
-              "uuid": "ddb127e8-0bb6-41f8-be96-6175eb70fce3",
-              "parentUUID": "bf089c8f-8906-4d19-8e91-17aa0c84eb6b",
+              "uuid": "ffd4732a-637d-4bde-a36b-b18937bcd012",
+              "parentUUID": "ca19d31b-718c-4b44-aa39-173f710dea14",
               "isHook": false,
               "skipped": false
             },
@@ -56,7 +56,7 @@
               "title": "Consultar 3000 operaciones",
               "fullTitle": "Consultas Consultar 3000 operaciones",
               "timedOut": null,
-              "duration": 45727,
+              "duration": 40451,
               "state": "passed",
               "speed": "slow",
               "pass": true,
@@ -65,21 +65,21 @@
               "context": null,
               "code": "cy.consultarOperaciones();",
               "err": {},
-              "uuid": "9594cd67-339b-4388-9753-9517e1ee32b6",
-              "parentUUID": "bf089c8f-8906-4d19-8e91-17aa0c84eb6b",
+              "uuid": "81d218b2-74bb-45b4-ae45-86534e8ec4a1",
+              "parentUUID": "ca19d31b-718c-4b44-aa39-173f710dea14",
               "isHook": false,
               "skipped": false
             }
           ],
           "suites": [],
           "passes": [
-            "ddb127e8-0bb6-41f8-be96-6175eb70fce3",
-            "9594cd67-339b-4388-9753-9517e1ee32b6"
+            "ffd4732a-637d-4bde-a36b-b18937bcd012",
+            "81d218b2-74bb-45b4-ae45-86534e8ec4a1"
           ],
           "failures": [],
           "pending": [],
           "skipped": [],
-          "duration": 49532,
+          "duration": 44076,
           "root": false,
           "rootEmpty": false,
           "_timeout": 2000
