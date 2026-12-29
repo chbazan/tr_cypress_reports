@@ -1,2 +1,2 @@
 Timestamp,Cliente,Ambiente,Versión actual,Versión comparada,Sección,P95 (ms) de la versión actual,P95 (ms) de la versión comparada,Porcentaje de mejora/empeora
-2026-12-23T09:36:00-03:00,Voii,Testing04,V4.738,V4.736,Operaciones,7349.4,7710.0,4.68
+2026-12-29T09:35:14-03:00,Voii,Testing04,V4.738,V4.736,Operaciones,7348.55,7710.0,4.69
