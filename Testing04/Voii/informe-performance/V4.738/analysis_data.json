@@ -5,8 +5,8 @@
       "cliente": "Voii",
       "version": "V4.738",
       "version_anterior": "V4.736",
-      "timestamp_informe": "2026-12-29T09:35:15-03:00",
-      "muestras": 18
+      "timestamp_informe": "2026-12-30T09:35:52-03:00",
+      "muestras": 19
     },
     "resumen": {
       "total_secciones": 1,
@@ -21,12 +21,12 @@
     "secciones": [
       {
         "seccion": "Operaciones",
-        "p95_actual_s": 7.35,
+        "p95_actual_s": 7.33,
         "p95_historico_s": 7.13,
-        "pct_mejora": -3.1,
+        "pct_mejora": -2.8,
         "estado": "estable",
         "p50_s": 1.96,
-        "ratio_p95_p50": 3.75,
+        "ratio_p95_p50": 3.74,
         "sla": {
           "color": "#27ae60",
           "bg": "#eafaf1",
@@ -40,23 +40,23 @@
       {
         "descripcion": "Dar de alta una operación de Cambios",
         "seccion": "Operaciones",
-        "p95_actual_s": 12.16,
+        "p95_actual_s": 11.99,
         "p95_historico_s": 8.31,
-        "pct_mejora": -46.3
+        "pct_mejora": -44.3
       },
       {
         "descripcion": "Dar de alta una operación de Repos",
         "seccion": "Operaciones",
-        "p95_actual_s": 8.35,
+        "p95_actual_s": 8.34,
         "p95_historico_s": 7.98,
-        "pct_mejora": -4.6
+        "pct_mejora": -4.4
       },
       {
         "descripcion": "Dar de alta una operación de Títulos",
         "seccion": "Operaciones",
-        "p95_actual_s": 4.59,
+        "p95_actual_s": 4.51,
         "p95_historico_s": 4.25,
-        "pct_mejora": -7.9
+        "pct_mejora": -6.2
       },
       {
         "descripcion": "Dar de alta una operación de Futuros",
@@ -70,7 +70,7 @@
         "seccion": "Operaciones",
         "p95_actual_s": 3.65,
         "p95_historico_s": 3.72,
-        "pct_mejora": 1.7
+        "pct_mejora": 1.9
       }
     ],
     "top_acciones_rapidas": [
@@ -86,28 +86,28 @@
         "seccion": "Operaciones",
         "p95_actual_s": 0.76,
         "p95_historico_s": 0.71,
-        "pct_mejora": -8.0
+        "pct_mejora": -7.0
       },
       {
         "descripcion": "Anular una operación de Cambios",
         "seccion": "Operaciones",
         "p95_actual_s": 0.78,
         "p95_historico_s": 0.94,
-        "pct_mejora": 17.1
+        "pct_mejora": 17.2
       },
       {
         "descripcion": "Anular una operación de Títulos",
         "seccion": "Operaciones",
-        "p95_actual_s": 0.86,
+        "p95_actual_s": 0.87,
         "p95_historico_s": 0.95,
-        "pct_mejora": 9.9
+        "pct_mejora": 8.8
       },
       {
         "descripcion": "Anular una operación de Caucion",
         "seccion": "Operaciones",
-        "p95_actual_s": 0.95,
+        "p95_actual_s": 0.94,
         "p95_historico_s": 0.73,
-        "pct_mejora": -30.4
+        "pct_mejora": -28.9
       }
     ],
     "top_acciones_mejoradas": [
@@ -116,80 +116,80 @@
         "seccion": "Operaciones",
         "p95_actual_s": 0.78,
         "p95_historico_s": 0.94,
-        "pct_mejora": 17.1
+        "pct_mejora": 17.2
       },
       {
         "descripcion": "Modificar una operación de Futuros",
         "seccion": "Operaciones",
         "p95_actual_s": 1.87,
         "p95_historico_s": 2.11,
-        "pct_mejora": 11.3
+        "pct_mejora": 11.5
       },
       {
         "descripcion": "Anular una operación de Títulos",
         "seccion": "Operaciones",
-        "p95_actual_s": 0.86,
+        "p95_actual_s": 0.87,
         "p95_historico_s": 0.95,
-        "pct_mejora": 9.9
+        "pct_mejora": 8.8
       },
       {
         "descripcion": "Modificar una operación de Calls",
         "seccion": "Operaciones",
-        "p95_actual_s": 2.04,
+        "p95_actual_s": 2.03,
         "p95_historico_s": 2.18,
-        "pct_mejora": 6.2
+        "pct_mejora": 7.0
       },
       {
-        "descripcion": "Dar de alta una operación de Calls",
+        "descripcion": "Modificar una operación de Caucion",
         "seccion": "Operaciones",
-        "p95_actual_s": 3.65,
-        "p95_historico_s": 3.72,
-        "pct_mejora": 1.7
+        "p95_actual_s": 2.18,
+        "p95_historico_s": 2.24,
+        "pct_mejora": 2.6
       }
     ],
     "top_acciones_degradadas": [
       {
         "descripcion": "Anular una operación de Adelanto",
         "seccion": "Operaciones",
-        "p95_actual_s": 1.16,
+        "p95_actual_s": 1.11,
         "p95_historico_s": 0.71,
-        "pct_mejora": -62.8
+        "pct_mejora": -55.7
       },
       {
         "descripcion": "Dar de alta una operación de Cambios",
         "seccion": "Operaciones",
-        "p95_actual_s": 12.16,
+        "p95_actual_s": 11.99,
         "p95_historico_s": 8.31,
-        "pct_mejora": -46.3
+        "pct_mejora": -44.3
       },
       {
         "descripcion": "Anular una operación de Caucion",
         "seccion": "Operaciones",
-        "p95_actual_s": 0.95,
+        "p95_actual_s": 0.94,
         "p95_historico_s": 0.73,
-        "pct_mejora": -30.4
+        "pct_mejora": -28.9
+      },
+      {
+        "descripcion": "Modificar una operación de Adelanto",
+        "seccion": "Operaciones",
+        "p95_actual_s": 2.07,
+        "p95_historico_s": 1.92,
+        "pct_mejora": -7.9
       },
       {
         "descripcion": "Anular una operación de Futuros",
         "seccion": "Operaciones",
         "p95_actual_s": 0.76,
         "p95_historico_s": 0.71,
-        "pct_mejora": -8.0
-      },
-      {
-        "descripcion": "Dar de alta una operación de Títulos",
-        "seccion": "Operaciones",
-        "p95_actual_s": 4.59,
-        "p95_historico_s": 4.25,
-        "pct_mejora": -7.9
+        "pct_mejora": -7.0
       }
     ],
     "comparativa_version_anterior": [
       {
         "seccion": "Operaciones",
-        "p95_actual_s": 7.35,
+        "p95_actual_s": 7.33,
         "p95_anterior_s": 7.71,
-        "pct_mejora": 4.7
+        "pct_mejora": 5.0
       }
     ],
     "impacto_cache": [],
@@ -212,16 +212,16 @@
       },
       {
         "version": "V4.738",
-        "p95_global_s": 7.35
+        "p95_global_s": 7.33
       }
     ],
     "nuevas_acciones": [],
     "impact_ranking": [
       {
         "seccion": "Operaciones",
-        "p95_actual_s": 7.35,
+        "p95_actual_s": 7.33,
         "n_acciones": 21,
-        "impact_score": 154.3,
+        "impact_score": 153.9,
         "estado": "estable"
       }
     ],
@@ -255,18 +255,18 @@
         "pct_improved": 0.0,
         "pct_degraded": 19.0,
         "best_improvement": {
-          "accion": "Modificar una operación de Adelanto",
-          "pct": -1.57,
-          "de_p95_s": 1.93,
-          "a_p95_s": 1.9,
+          "accion": "Modificar una operación de Calls",
+          "pct": -0.11,
+          "de_p95_s": 2.03,
+          "a_p95_s": 2.03,
           "de_version": "V4.736",
           "a_version": "V4.738"
         },
         "worst_degradation": {
           "accion": "Anular una operación de Adelanto",
-          "pct": 61.47,
+          "pct": 54.4,
           "de_p95_s": 0.72,
-          "a_p95_s": 1.16,
+          "a_p95_s": 1.11,
           "de_version": "V4.736",
           "a_version": "V4.738"
         }
@@ -279,18 +279,18 @@
   },
   "conclusions": {
     "estado_general": "bueno",
-    "resumen_ejecutivo": "Análisis de Voii / V4.738 (Testing04) con 18 muestras. 0 de 1 secciones muestran mejoras, 0 degradaciones. Sin alertas de degradación crítica.",
+    "resumen_ejecutivo": "Análisis de Voii / V4.738 (Testing04) con 19 muestras. 0 de 1 secciones muestran mejoras, 0 degradaciones. Sin alertas de degradación crítica.",
     "escalar": {
       "titulo": "No hay alertas críticas en esta versión",
       "detalle": "Ninguna sección superó el umbral de degradación del 15% respecto al histórico acumulado."
     },
     "investigar": {
       "titulo": "Acción más lenta: Dar de alta una operación de Cambios",
-      "detalle": "P95 de 12.16s en la sección Operaciones. Evaluar si el tiempo es aceptable para el usuario."
+      "detalle": "P95 de 11.99s en la sección Operaciones. Evaluar si el tiempo es aceptable para el usuario."
     },
     "optimizar": {
       "titulo": "Mayor degradación: Anular una operación de Adelanto",
-      "detalle": "Empeoró 62.8% (de 0.71s a 1.16s) en Operaciones."
+      "detalle": "Empeoró 55.7% (de 0.71s a 1.11s) en Operaciones."
     },
     "hallazgos": [
       {
@@ -312,7 +312,7 @@
         "prioridad": "P3",
         "seccion": "General",
         "accion": "Acumular más muestras para consolidar baseline de esta versión",
-        "evidencia": "Con 18 muestras, ≥5 dan P95 más estable y confiable"
+        "evidencia": "Con 19 muestras, ≥5 dan P95 más estable y confiable"
       }
     ]
   },
